@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NS Laptop Service Center — Expert Laptop Repair & Support</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='20' y='15' width='60' height='42' rx='4' fill='%230a0f1c' stroke='%2300d4ff' stroke-width='4'/><rect x='28' y='22' width='44' height='28' rx='2' fill='%2300d4ff' opacity='0.2'/><path d='M10 62 L90 62 L95 72 Q95 76 91 76 L9 76 Q5 76 5 72 Z' fill='%230a0f1c' stroke='%2300d4ff' stroke-width='3'/><circle cx='50' cy='69' r='3' fill='%2300d4ff'/></svg>">
+    <meta name="description"
+        content="NS Laptop Service Center offers professional laptop repair, data recovery, hardware upgrades, virus removal, and screen replacement services. Book your service today!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">💻</span>
+                <span class="logo-text">NS <span class="accent">Laptop</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#book">Book Service</a></li>
+                <li><a href="#track">Track</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-badge animate-in">⚡ Trusted by 10,000+ Customers</span>
+            <h1 class="hero-title animate-in">Expert <span class="gradient-text">Laptop Repair</span> &amp; Service
+                Center</h1>
+            <p class="hero-subtitle animate-in">Fast, reliable, and affordable laptop repair services. From cracked
+                screens to data recovery — we've got you covered with certified technicians.</p>
+            <div class="hero-cta animate-in">
+                <a href="#book" class="btn btn-primary">Book a Service</a>
+                <a href="#track" class="btn btn-outline">Track Your Order</a>
+            </div>
+            <div class="hero-stats animate-in">
+                <div class="stat">
+                    <span class="stat-num">10K+</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">98%</span>
+                    <span class="stat-label">Success Rate</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">24hr</span>
+                    <span class="stat-label">Avg. Turnaround</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header animate-in">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+                <p class="section-desc">Comprehensive laptop care — from quick fixes to deep recovery work.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-in" data-delay="0">
+                    <div class="service-icon">🔧</div>
+                    <h3>Laptop Repair</h3>
+                    <p>Motherboard repair, charging port fixes, overheating issues, and more.</p>
+                    <span class="service-price">From ₹499</span>
+                </div>
+                <div class="service-card animate-in" data-delay="1">
+                    <div class="service-icon">💾</div>
+                    <h3>Data Recovery</h3>
+                    <p>Lost your data? We recover files from damaged drives with a high success rate.</p>
+                    <span class="service-price">From ₹999</span>
+                </div>
+                <div class="service-card animate-in" data-delay="2">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Hardware Upgrade</h3>
+                    <p>RAM, SSD, battery replacement — boost your laptop's performance instantly.</p>
+                    <span class="service-price">From ₹699</span>
+                </div>
+                <div class="service-card animate-in" data-delay="3">
+                    <div class="service-icon">📦</div>
+                    <h3>Software Installation</h3>
+                    <p>OS installation, driver setup, antivirus, and essential software packages.</p>
+                    <span class="service-price">From ₹299</span>
+                </div>
+                <div class="service-card animate-in" data-delay="4">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Virus Removal</h3>
+                    <p>Complete malware cleanup, security patching, and system hardening.</p>
+                    <span class="service-price">From ₹399</span>
+                </div>
+                <div class="service-card animate-in" data-delay="5">
+                    <div class="service-icon">🖥️</div>
+                    <h3>Screen Replacement</h3>
+                    <p>Broken or flickering screen? We replace with original-quality panels.</p>
+                    <span class="service-price">From ₹1,499</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header animate-in">
+                <span class="section-tag">Simple Process</span>
+                <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+                <p class="section-desc">Three easy steps to get your laptop fixed.</p>
+            </div>
+            <div class="steps">
+                <div class="step animate-in" data-delay="0">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📋</div>
+                    <h3>Book Online</h3>
+                    <p>Fill out our simple booking form with your device and issue details.</p>
+                </div>
+                <div class="step-connector animate-in"></div>
+                <div class="step animate-in" data-delay="1">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🔧</div>
+                    <h3>We Fix It</h3>
+                    <p>Our certified technicians diagnose and repair your laptop with care.</p>
+                </div>
+                <div class="step-connector animate-in"></div>
+                <div class="step animate-in" data-delay="2">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">✅</div>
+                    <h3>Pickup / Delivery</h3>
+                    <p>Collect your repaired laptop or we deliver it right to your door.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BOOK A SERVICE ========== -->
+    <section class="section book-section" id="book">
+        <div class="container">
+            <div class="section-header animate-in">
+                <span class="section-tag">Get Started</span>
+                <h2 class="section-title">Book a <span class="gradient-text">Service</span></h2>
+                <p class="section-desc">Tell us about your laptop issue and we'll take it from here.</p>
+            </div>
+            <div class="book-wrapper animate-in">
+                <form class="book-form" id="bookForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="custName">Full Name *</label>
+                            <input type="text" id="custName" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="custEmail">Email Address *</label>
+                            <input type="email" id="custEmail" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="custPhone">Phone Number *</label>
+                            <input type="tel" id="custPhone" placeholder="+91 98765 43210" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="deviceModel">Laptop Model *</label>
+                            <input type="text" id="deviceModel" placeholder="e.g. Dell Inspiron 15" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="serviceType">Service Type *</label>
+                            <select id="serviceType" required>
+                                <option value="" disabled selected>Select a service</option>
+                                <option value="Laptop Repair">Laptop Repair</option>
+                                <option value="Data Recovery">Data Recovery</option>
+                                <option value="Hardware Upgrade">Hardware Upgrade</option>
+                                <option value="Software Installation">Software Installation</option>
+                                <option value="Virus Removal">Virus Removal</option>
+                                <option value="Screen Replacement">Screen Replacement</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="priority">Priority</label>
+                            <select id="priority">
+                                <option value="Normal" selected>Normal</option>
+                                <option value="Urgent">Urgent (+ ₹200)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="issueDesc">Issue Description *</label>
+                        <textarea id="issueDesc" rows="4" placeholder="Describe the problem you're facing..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="bookBtn">
+                        <span class="btn-text">Submit Booking</span>
+                        <span class="btn-loader" style="display:none;"></span>
+                    </button>
+                </form>
+                <!-- Confirmation Modal -->
+                <div class="modal-overlay" id="confirmModal" style="display:none;">
+                    <div class="modal-card">
+                        <div class="modal-icon">🎉</div>
+                        <h3>Booking Confirmed!</h3>
+                        <p>Your service request has been submitted successfully.</p>
+                        <div class="booking-id-display">
+                            <span class="label">Your Booking ID</span>
+                            <span class="booking-id" id="generatedId"></span>
+                            <button class="btn-copy" id="copyIdBtn" title="Copy ID">📋</button>
+                        </div>
+                        <p class="modal-note">Save this ID to track your service status.</p>
+                        <button class="btn btn-primary" id="closeModal">Got it!</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TRACK SERVICE ========== -->
+    <section class="section track-section" id="track">
+        <div class="container">
+            <div class="section-header animate-in">
+                <span class="section-tag">Stay Updated</span>
+                <h2 class="section-title">Track Your <span class="gradient-text">Service</span></h2>
+                <p class="section-desc">Enter your booking ID to see real-time status of your repair.</p>
+            </div>
+            <div class="track-wrapper animate-in">
+                <form class="track-form" id="trackForm">
+                    <div class="track-input-group">
+                        <input type="text" id="trackId" placeholder="Enter Booking ID (e.g. NS-12345)" required>
+                        <button type="submit" class="btn btn-primary">Track</button>
+                    </div>
+                </form>
+                <div class="track-result" id="trackResult" style="display:none;">
+                    <div class="track-card">
+                        <div class="track-header">
+                            <span class="track-booking-id" id="resultBookingId"></span>
+                            <span class="track-status-badge" id="resultStatus"></span>
+                        </div>
+                        <div class="track-details">
+                            <div class="track-detail">
+                                <span class="detail-label">Customer</span>
+                                <span class="detail-value" id="resultName"></span>
+                            </div>
+                            <div class="track-detail">
+                                <span class="detail-label">Device</span>
+                                <span class="detail-value" id="resultDevice"></span>
+                            </div>
+                            <div class="track-detail">
+                                <span class="detail-label">Service</span>
+                                <span class="detail-value" id="resultService"></span>
+                            </div>
+                            <div class="track-detail">
+                                <span class="detail-label">Issue</span>
+                                <span class="detail-value" id="resultIssue"></span>
+                            </div>
+                            <div class="track-detail">
+                                <span class="detail-label">Priority</span>
+                                <span class="detail-value" id="resultPriority"></span>
+                            </div>
+                            <div class="track-detail">
+                                <span class="detail-label">Date Booked</span>
+                                <span class="detail-value" id="resultDate"></span>
+                            </div>
+                        </div>
+                        <div class="track-progress">
+                            <div class="progress-step completed" data-step="booked">
+                                <div class="progress-dot"></div>
+                                <span>Booked</span>
+                            </div>
+                            <div class="progress-line"></div>
+                            <div class="progress-step" data-step="diagnosing" id="stepDiagnose">
+                                <div class="progress-dot"></div>
+                                <span>Diagnosing</span>
+                            </div>
+                            <div class="progress-line"></div>
+                            <div class="progress-step" data-step="repairing" id="stepRepair">
+                                <div class="progress-dot"></div>
+                                <span>Repairing</span>
+                            </div>
+                            <div class="progress-line"></div>
+                            <div class="progress-step" data-step="ready" id="stepReady">
+                                <div class="progress-dot"></div>
+                                <span>Ready</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="track-error" id="trackError" style="display:none;">
+                    <div class="error-icon">🔍</div>
+                    <p>No booking found with that ID. Please check and try again.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-in">
+                <span class="section-tag">What They Say</span>
+                <h2 class="section-title">Customer <span class="gradient-text">Reviews</span></h2>
+                <p class="section-desc">Real feedback from real customers who trusted us.</p>
+            </div>
+            <div class="testimonial-carousel animate-in">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"My laptop was completely dead and NS Laptop brought it back to life
+                            in just one day. Amazing service and fair pricing!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RK</div>
+                            <div>
+                                <strong>Rahul Kumar</strong>
+                                <span>Dell Inspiron 15</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Lost all my college project files. The data recovery team rescued
+                            everything! Can't thank them enough."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">PS</div>
+                            <div>
+                                <strong>Priya Sharma</strong>
+                                <span>HP Pavilion</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Got my screen replaced in under 3 hours. The quality is exactly
+                            like original. Highly recommend NS Laptop!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AJ</div>
+                            <div>
+                                <strong>Amit Joshi</strong>
+                                <span>Lenovo ThinkPad</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Professional, quick, and honest. They even told me which parts
+                            didn't need replacing, saving me money!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">NR</div>
+                            <div>
+                                <strong>Neha Reddy</strong>
+                                <span>ASUS VivoBook</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The SSD upgrade transformed my old laptop into a beast! Boots in
+                            seconds now. Great value for money."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">VK</div>
+                            <div>
+                                <strong>Vikram Kapoor</strong>
+                                <span>Acer Aspire</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="carouselPrev" aria-label="Previous">‹</button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn" id="carouselNext" aria-label="Next">›</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header animate-in">
+                <span class="section-tag">Need Answers?</span>
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-list animate-in">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long does a typical repair take?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most repairs are completed within 24-48 hours. Simple fixes like software installation or
+                            virus removal can be done in 2-4 hours. Complex repairs like motherboard work may take 3-5
+                            working days.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you provide a warranty on repairs?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! All our repairs come with a 30-day warranty on service and a 6-month warranty on
+                            replacement parts. If the same issue recurs, we fix it free of charge.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What brands do you service?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We service all major laptop brands including Dell, HP, Lenovo, ASUS, Acer, Apple MacBook,
+                            MSI, Samsung, and more. Our technicians are trained across all platforms.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is my data safe during repairs?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We follow strict data privacy protocols. Your data is never accessed or modified
+                            unless the service specifically requires it (like data recovery). We recommend backing up
+                            important files before bringing in your laptop.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer pickup and delivery?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer free pickup and delivery within a 10km radius of our service center. For
+                            locations beyond that, a nominal delivery charge applies. You can also drop off your laptop
+                            at our center directly.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How do I track my repair status?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>After booking, you'll receive a unique booking ID (e.g., NS-12345). Use the "Track Service"
+                            section on our website to check your repair status in real-time. You can also call us for
+                            updates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT / FOOTER ========== -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <!-- Google Maps Embed -->
+            <div class="footer-map animate-in">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3808.336494284215!2d78.548064!3d17.3475339!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb999e45d083ef%3A0x624d6a75dec37271!2sN.S%20LAPTOP%20SERVICE%20CENTER%20-%20L%20B%20Nagar!5e0!3m2!1sen!2sin!4v1740403200000"
+                    width="100%" height="300" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <span class="logo-icon">💻</span>
+                        <span class="logo-text">NS <span class="accent">Laptop</span></span>
+                    </a>
+                    <p>Your trusted partner for all laptop repair and service needs. Fast, reliable, and affordable —
+                        located at L B Nagar, Hyderabad.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#book">Book Service</a></li>
+                        <li><a href="#track">Track Order</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Laptop Repair</a></li>
+                        <li><a href="#services">Data Recovery</a></li>
+                        <li><a href="#services">Hardware Upgrade</a></li>
+                        <li><a href="#services">Screen Replacement</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="https://maps.app.goo.gl/nfpG1Ds7rJJGSxPF7" target="_blank"
+                                class="footer-contact-link">📍 N.S Laptop Service Center, L B Nagar, Hyderabad</a></li>
+                        <li><a href="mailto:krovinani8790@gmail.com" class="footer-contact-link">✉️
+                                krovinani8790@gmail.com</a></li>
+                        <li><a href="tel:+917981234663" class="footer-contact-link">📞 +91 7981234663</a></li>
+                        <li>🕐 Mon–Sun: 9AM – 9PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NS Laptop Service Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <!-- ========== TOAST NOTIFICATION ========== -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
